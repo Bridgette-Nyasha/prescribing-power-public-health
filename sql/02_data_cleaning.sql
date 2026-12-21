@@ -1,1 +1,2 @@
-
+-- Clean and prepare the datasets
+-- Check missing values and duplicates
