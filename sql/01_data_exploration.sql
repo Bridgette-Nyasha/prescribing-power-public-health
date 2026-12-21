@@ -1,1 +1,2 @@
-
+-- Explore the source datasets
+-- Check columns, data types and sample records
